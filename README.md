@@ -102,6 +102,10 @@ Dengan mengaktifkan penukaran orientasi kamera (`Swap[X]: ON`), hasil rekonstruk
 | **Lebar Objek** | **33,44 cm** | $190,6\text{ cm}$ | Permukaan bermotif menghasilkan estimasi kedalaman $Z$ yang stabil. |
 | **Tinggi Objek** | **32,33 cm** | $185,0\text{ cm}$ | Konsisten pada rentang jarak $1,85 - 1,98\text{ m}$ dari kamera. |
 
+![image](pengukuran_tinggi.png)
+![image](hasil_kedua.png)
+![image](hasil_disparity.png)
+
 ### 4. Faktor Teknis yang Memengaruhi Akurasi Sistem
 
 * **Pengaruh Permukaan Minim Tekstur (*Textureless Surface*):** Algoritma pencocokan blok (*StereoSGBM*) mengandalkan variasi intensitas piksel antar blok. Pada area lantai keramik putih dan plafon yang homogen serta memantulkan cahaya, algoritma mengalami *false matching* sehingga titik kaki terbaca jauh lebih dekat ($Z = 55\text{ cm}$) dibandingkan posisi berdiri sebenarnya ($Z \approx 180\text{ cm}$).
