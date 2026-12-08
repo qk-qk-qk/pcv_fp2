@@ -1,0 +1,5 @@
+=== LAPORAN PENGUKURAN STEREO VISION ===
+[1] Tinggi Subjek (Orang): 165.79 cm (Jarak Z: 117.64 cm)
+[2] Panjang Objek: 30.74 cm (Jarak Z: 197.87 cm)
+[3] Lebar Objek: 33.44 cm (Jarak Z: 190.62 cm)
+[4] Tinggi Objek: 32.33 cm (Jarak Z: 185.02 cm)
